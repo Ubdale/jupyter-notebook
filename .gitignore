@@ -1,0 +1,12 @@
+# Virtual environment (har computer pe alag banta hai, GitHub pe nahi jata)
+.venv/
+
+# Jupyter ki auto-save files
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
